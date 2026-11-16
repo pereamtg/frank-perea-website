@@ -1081,18 +1081,8 @@ button { font-family: inherit; cursor: pointer; }
   justify-content: center;
 }
 .blog-card__image-label { font-size: var(--fs-xs); color: var(--text-soft); }
-.blog-card__image--text {
-  background: var(--c-navy-deep);
-  padding: var(--sp-6);
-  text-align: center;
-}
-.blog-card__image--text span {
-  font-family: 'Fraunces', Georgia, serif;
-  font-size: var(--fs-xl);
-  font-weight: 600;
-  color: var(--c-gold);
-  line-height: 1.25;
-}
+.blog-card__image--photo { overflow: hidden; }
+.blog-card__image--photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .blog-card__body {
   padding: var(--sp-6);
   display: flex;
