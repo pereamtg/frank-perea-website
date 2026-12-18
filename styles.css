@@ -737,7 +737,7 @@ button { font-family: inherit; cursor: pointer; }
 /* Stages + client photo side by side; photo stacks under the stages on smaller screens */
 .usp-side {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, .72fr);
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   gap: var(--sp-5);
   align-items: stretch;
 }
@@ -748,6 +748,10 @@ button { font-family: inherit; cursor: pointer; }
   object-fit: cover;
   object-position: 50% 55%;
   border-radius: var(--radius-lg);
+}
+/* Desktop: give the stages + photo side more room so the whole photo shows */
+@media (min-width: 1101px) {
+  .usp-grid { grid-template-columns: .9fr 1.3fr; }
 }
 @media (max-width: 1100px) {
   .usp-side { grid-template-columns: 1fr; }
